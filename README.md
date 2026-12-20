@@ -34,10 +34,11 @@
 
 | Target | Extractor | Raw Input | Clean Output | Token Reduction |
 |---|---|---:|---:|---:|
+| Wikipedia (`Model Context Protocol`) | `web` | `68,640` tok | `4,000` tok | **`-94.2%`** |
+| Official Python Blog RSS Feed | `rss` | `6,074` tok | `573` tok | **`-90.6%`** |
+| Hacker News Top 10 (`hn:top`) | `hackernews` | `3,195` tok | `326` tok | **`-89.8%`** |
 | ArXiv Paper (`1706.03762`) | `arxiv` | `742` tok | `361` tok | **`-51.3%`** |
-| Hacker News Thread (`#8863`) | `hackernews` | `1,893` tok | `1,489` tok | **`-21.3%`** |
 | GitHub Repo (`open-data-benchmarks/skills`) | `github` | `4,156` tok | `2,399` tok | **`-42.3%`** |
-| Web Article (`https://example.com`) | `web` | `145` tok | `48` tok | **`-66.9%`** |
 
 ## Quick Start (`npx` / `uvx` / Agent Skill / MCP)
 
