@@ -5,7 +5,7 @@
 [![Zero API Key](https://img.shields.io/badge/API_Key-Not_Required_(100%25_Free)-2EA043.svg)](#7-free-built-in-extractors)
 [![CI](https://github.com/open-data-benchmarks/read-any/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/read-any/actions/workflows/ci.yml)
 
-**English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [Agent Skill (`SKILL.md`)](./SKILL.md)
+**English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [Agent Skills (5 skills)](./skills/read-any/SKILL.md)
 
 <!-- exclusive-sponsor-banner -->
 > **Exclusive Sponsor — [EveryInfra](https://everyinfra.com/app?ref=d2-mag-fetch-b1)**
