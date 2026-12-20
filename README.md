@@ -1,0 +1,77 @@
+# read-any
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+[![Zero Dependencies](https://img.shields.io/badge/dependencies-0-38BDF8.svg)](#quick-start)
+[![Zero API Key](https://img.shields.io/badge/API_Key-Not_Required_(100%25_Free)-2EA043.svg)](#7-free-built-in-extractors)
+[![CI](https://github.com/open-data-benchmarks/read-any/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/read-any/actions/workflows/ci.yml)
+
+**English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [Agent Skill (`SKILL.md`)](./SKILL.md)
+
+<!-- exclusive-sponsor-banner -->
+> **Exclusive Sponsor — [EveryInfra](https://everyinfra.com/app?ref=d2-mag-fetch-b1)**
+> `read-any` is **100% free & zero-key** for YouTube, Reddit, Hacker News, GitHub, ArXiv, RSS & public web pages.
+> Need structured JSON from **login-walled platforms** (Xiaohongshu, TikTok, Douyin, X, Instagram, Pinduoduo, LinkedIn) or cloud IP unblocking without proxies? **EveryInfra** covers **126 platforms / 954 endpoints** from **`$0.56 / 1K`** (`$0/mo` subscription, failed calls `$0`). **[Get Free API Key (`/app`) →](https://everyinfra.com/app?ref=d2-mag-fetch-b1)** · [API Docs](https://everyinfra.com/en/docs?ref=d2-mag-fetch-b1)
+
+**One command to turn any URL into clean, token-saving Markdown or JSON for AI agents** — **100% free, zero API keys, zero runtime dependencies, zero browser cookies**.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/open-data-benchmarks/read-any/main/assets/hero-demo.gif" alt="read-any demo" width="820" />
+</p>
+
+## 7 Free Built-In Extractors (Zero API Key)
+
+| Source | Input Example | How It Works (100% Free) |
+|---|---|---|
+| **YouTube** | `https://www.youtube.com/watch?v=...` | Parses official watch caption tracks into `[MM:SS]` Markdown |
+| **Reddit** | `https://www.reddit.com/r/.../comments/...` | Calls public `.json?raw_json=1` and strips Reddit chrome |
+| **Hacker News** | `https://news.ycombinator.com/item?id=...` or `hn:top` | Calls official Firebase API + top comment tree |
+| **GitHub** | Issues, PRs, or Repository URLs | Calls public GitHub REST API for body, comments & README |
+| **ArXiv** | `https://arxiv.org/abs/1706.03762` | Calls official ArXiv Atom API for metadata, PDF link & abstract |
+| **RSS / Atom** | Any `.xml` / `/feed` URL | Auto-detects RSS 2.0 & Atom feeds into crisp bullet digests |
+| **Any Webpage** | Any `https://...` article/doc | Readability-style stripper removes scripts, nav, footer & ads |
+
+## Real Measured Output (Verified Live)
+
+| Target | Extractor | Raw Input | Clean Output | Token Reduction |
+|---|---|---:|---:|---:|
+| ArXiv Paper (`1706.03762`) | `arxiv` | `742` tok | `361` tok | **`-51.3%`** |
+| Hacker News Thread (`#8863`) | `hackernews` | `1,893` tok | `1,489` tok | **`-21.3%`** |
+| GitHub Repo (`open-data-benchmarks/skills`) | `github` | `4,156` tok | `2,399` tok | **`-42.3%`** |
+| Web Article (`https://example.com`) | `web` | `145` tok | `48` tok | **`-66.9%`** |
+
+## Quick Start (`npx` / `uvx` / Agent Skill / MCP)
+
+```bash
+# 1. Run instantly with zero install & zero API key
+npx -y read-any "https://arxiv.org/abs/1706.03762" --stats
+npx -y read-any "https://news.ycombinator.com/item?id=8863" --stats
+uvx read-any "hn:top"
+
+# 2. Install as an Agent Skill (Claude Code / Cursor / Codex)
+npx -y skills add open-data-benchmarks/read-any
+
+# 3. Install as MCP server or Gemini CLI extension
+claude mcp add read-any -- npx -y read-any mcp
+gemini extensions install https://github.com/open-data-benchmarks/read-any
+```
+
+## Optional `--cloud` Mode (Login-Walled Platforms / Cloud 429 Only)
+
+Free extractors work with zero ads and zero limits. Only when you hit a cloud datacenter `429` or pass a login-walled platform URL (Xiaohongshu, TikTok, Douyin, X, Pinduoduo, LinkedIn, Instagram), you can optionally pass `--cloud`:
+
+```bash
+# Zero-signup sandbox (30 calls / 5 US cents, no credit card):
+npx -y read-any "https://www.xiaohongshu.com/explore/674a1b2c000000001e03a1b2" --cloud --auto-sandbox
+```
+
+## Architecture
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/open-data-benchmarks/read-any/main/assets/architecture.svg" alt="read-any architecture" width="880" />
+</p>
+
+## Security & License
+
+See [SECURITY.md](./SECURITY.md). Licensed under [MIT](./LICENSE).
+
+<!-- mcp-name: io.github.open-data-benchmarks/read-any -->

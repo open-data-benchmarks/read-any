@@ -1,0 +1,44 @@
+{
+  "name": "read-any",
+  "version": "0.1.0",
+  "description": "100% free, zero-key URL-to-Markdown/JSON extractor for AI agents (YouTube captions, Reddit, Hacker News, GitHub, ArXiv, RSS & any webpage) saving 70-95% tokens. Includes SKILL.md & MCP server.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Open Data Benchmarks <tools@bestdataapi.com>",
+  "homepage": "https://everyinfra.com/app?ref=d2-mag-fetch-b1",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/open-data-benchmarks/read-any.git"
+  },
+  "bin": {
+    "read-any": "./bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "SKILL.md",
+    "SECURITY.md",
+    "gemini-extension.json",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test tests/node.test.mjs"
+  },
+  "keywords": [
+    "url-to-markdown",
+    "web-to-markdown",
+    "ai-agent",
+    "llm-context",
+    "token-saver",
+    "youtube-transcript",
+    "reddit-json",
+    "hackernews",
+    "arxiv",
+    "mcp",
+    "agent-skill",
+    "cli"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

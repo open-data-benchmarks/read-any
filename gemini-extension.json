@@ -1,0 +1,15 @@
+{
+  "name": "read-any",
+  "version": "0.1.0",
+  "description": "100% free, zero-key URL-to-Markdown extractor for YouTube, Reddit, Hacker News, GitHub, ArXiv, RSS & any webpage.",
+  "contextFileName": "SKILL.md",
+  "mcpServers": {
+    "read-any": {
+      "command": "node",
+      "args": [
+        "${extensionPath}/bin/cli.js",
+        "mcp"
+      ]
+    }
+  }
+}
