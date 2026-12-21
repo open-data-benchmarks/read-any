@@ -1,3 +1,11 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/open-data-benchmarks/read-any/main/assets/banner-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/open-data-benchmarks/read-any/main/assets/banner-light.png" />
+    <img alt="read-any — URL to Clean Markdown for AI Agents (-94.2% tokens)" src="https://raw.githubusercontent.com/open-data-benchmarks/read-any/main/assets/banner-light.png" width="100%" />
+  </picture>
+</p>
+
 # read-any（100% 免费零 Key 的 AI 网页/字幕/社区正文提取器）
 
 [English](./README.md) · **中文** · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
