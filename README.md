@@ -4,6 +4,7 @@
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-38BDF8.svg)](#quick-start)
 [![Zero API Key](https://img.shields.io/badge/API_Key-Not_Required_(100%25_Free)-2EA043.svg)](#7-free-built-in-extractors)
 [![CI](https://github.com/open-data-benchmarks/read-any/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/read-any/actions/workflows/ci.yml)
+[![Glama MCP Server](https://glama.ai/mcp/servers/open-data-benchmarks/read-any/badges/score.svg)](https://glama.ai/mcp/servers/open-data-benchmarks/read-any)
 
 **English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [Agent Skills (5 skills)](./skills/read-any/SKILL.md)
 
@@ -40,19 +41,22 @@
 | ArXiv Paper (`1706.03762`) | `arxiv` | `742` tok | `361` tok | **`-51.3%`** |
 | GitHub Repo (`open-data-benchmarks/skills`) | `github` | `4,156` tok | `2,399` tok | **`-42.3%`** |
 
-## Quick Start (`npx` / `uvx` / Agent Skill / MCP)
+## Quick Start (`uvx` / `npx` / Agent Skill / MCP)
 
 ```bash
-# 1. Run instantly with zero install & zero API key
-npx -y read-any "https://arxiv.org/abs/1706.03762" --stats
-npx -y read-any "https://news.ycombinator.com/item?id=8863" --stats
+# 1. Run instantly with zero install & zero API key (PyPI / uvx)
+uvx read-any "https://arxiv.org/abs/1706.03762" --stats
+uvx read-any "https://news.ycombinator.com/item?id=8863" --stats
 uvx read-any "hn:top"
 
-# 2. Install as an Agent Skill (Claude Code / Cursor / Codex)
+# Or via Node.js directly from GitHub (zero global install)
+npx -y github:open-data-benchmarks/read-any "https://arxiv.org/abs/1706.03762" --stats
+
+# 2. Install all 5 vertical Agent Skills (Claude Code / Cursor / Codex)
 npx -y skills add open-data-benchmarks/read-any
 
 # 3. Install as MCP server or Gemini CLI extension
-claude mcp add read-any -- npx -y read-any mcp
+claude mcp add read-any -- npx -y github:open-data-benchmarks/read-any mcp
 gemini extensions install https://github.com/open-data-benchmarks/read-any
 ```
 
@@ -62,7 +66,7 @@ Free extractors work with zero ads and zero limits. Only when you hit a cloud da
 
 ```bash
 # Zero-signup sandbox (30 calls / 5 US cents, no credit card):
-npx -y read-any "https://www.xiaohongshu.com/explore/674a1b2c000000001e03a1b2" --cloud --auto-sandbox
+uvx read-any "https://www.xiaohongshu.com/explore/674a1b2c000000001e03a1b2" --cloud --auto-sandbox
 ```
 
 ## Architecture
