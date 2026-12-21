@@ -33,6 +33,11 @@ async function main() {
   });
   if (opts.json || !out.ok) {
     console.log(JSON.stringify(out, null, 2));
+    const hint = (out.meta && out.meta.upgrade_hint) || out.cloud_hint || out.hint;
+    if (!out.ok && hint) {
+      // Always emit 1-line hint to stderr even in non-TTY / CI / Coding Agent pipes
+      console.error(`[read-any hint] ${hint}`);
+    }
     if (!out.ok) process.exitCode = 1;
     return;
   }

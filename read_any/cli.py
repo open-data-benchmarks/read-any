@@ -20,6 +20,10 @@ def main(argv: list[str] | None = None) -> int:
     out = read_any(args.url, cloud=args.cloud, auto_sandbox=args.auto_sandbox, max_chars=args.max_chars)
     if args.json or not out.get("ok"):
         print(json.dumps(out, indent=2, ensure_ascii=False))
+        hint = (out.get("meta") or {}).get("upgrade_hint") or out.get("cloud_hint") or out.get("hint")
+        if not out.get("ok") and hint:
+            # Always emit to stderr even in non-TTY / CI / Coding Agent pipes (zero isTTY suppression)
+            print(f"[read-any hint] {hint}", file=sys.stderr)
         return 0 if out.get("ok") else 1
     if args.stats:
         print(f"[read-any] source={out['source']} raw={out['raw_tokens_est']} tok -> clean={out['clean_tokens_est']} tok (saved {out['tokens_saved_pct']}%)", file=sys.stderr)

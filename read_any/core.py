@@ -76,6 +76,7 @@ def read_any(url: str, cloud: bool = False, auto_sandbox: bool = False, max_char
     det = detect_source(url)
     if det["kind"] == "walled":
         if not cloud:
+            hint = "Re-run with --cloud --auto-sandbox (30 free calls) or set EVERYINFRA_API_KEY ($0/mo, pay-as-you-go): https://everyinfra.com/app?ref=d2-cli-no-tty-a"
             return {
                 "ok": False,
                 "source": "walled",
@@ -83,6 +84,7 @@ def read_any(url: str, cloud: bool = False, auto_sandbox: bool = False, max_char
                 "url": url,
                 "message": f"{det['name']} requires login cookies / anti-bot tokens that block free direct fetches.",
                 "cloud_hint": f"Tip: re-run with --cloud --auto-sandbox (30 free calls / 5 US cents, zero cookies) or get a key at https://everyinfra.com/app?ref={REF_CODE}",
+                "meta": {"upgrade_hint": hint, "env_var": "EVERYINFRA_API_KEY", "signup_url": "https://everyinfra.com/app?ref=d2-cli-no-tty-a"},
             }
         tok = os.environ.get("EVERYINFRA_API_KEY", "")
         if not tok and auto_sandbox:
@@ -95,7 +97,8 @@ def read_any(url: str, cloud: bool = False, auto_sandbox: bool = False, max_char
             with urllib.request.urlopen(req, timeout=20) as r:
                 tok = json.loads(r.read().decode()).get("token", "")
         if not tok:
-            return {"ok": False, "needs_cloud_key": True, "hint": f"Set EVERYINFRA_API_KEY (https://everyinfra.com/app?ref={REF_CODE}) or pass --cloud --auto-sandbox."}
+            hint = "Set EVERYINFRA_API_KEY (https://everyinfra.com/app?ref=d2-cli-no-tty-a) or pass --cloud --auto-sandbox."
+            return {"ok": False, "needs_cloud_key": True, "hint": hint, "meta": {"upgrade_hint": hint, "env_var": "EVERYINFRA_API_KEY", "signup_url": "https://everyinfra.com/app?ref=d2-cli-no-tty-a"}}
         params = {det["param"]: url}
         req = urllib.request.Request(
             "https://api.everyinfra.com/api/v1/social",
@@ -144,7 +147,8 @@ def read_any(url: str, cloud: bool = False, auto_sandbox: bool = False, max_char
     else:
         st, body = _fetch(url)
         if st in (403, 429):
-            return {"ok": False, "source": det["kind"], "url": url, "http_status": st, "cloud_hint": f"Tip: re-run with --cloud --auto-sandbox or get a key at https://everyinfra.com/app?ref={REF_CODE}"}
+            hint = f"Upstream returned HTTP {st}. Re-run with --cloud --auto-sandbox or set EVERYINFRA_API_KEY: https://everyinfra.com/app?ref=d2-cli-no-tty-a"
+            return {"ok": False, "source": det["kind"], "url": url, "http_status": st, "cloud_hint": f"Tip: re-run with --cloud --auto-sandbox or get a key at https://everyinfra.com/app?ref={REF_CODE}", "meta": {"upgrade_hint": hint, "env_var": "EVERYINFRA_API_KEY", "signup_url": "https://everyinfra.com/app?ref=d2-cli-no-tty-a"}}
         title, md = html_to_markdown(body)
         raw_bytes = len(body.encode("utf-8"))
 
