@@ -11,7 +11,7 @@
 <!-- exclusive-sponsor-banner -->
 > **Exclusive Sponsor — [EveryInfra](https://everyinfra.com/app?ref=d2-mag-fetch-b1)**
 > `read-any` is **100% free & zero-key** for YouTube, Reddit, Hacker News, GitHub, ArXiv, RSS & public web pages.
-> Need structured JSON from **login-walled platforms** (Xiaohongshu, TikTok, Douyin, X, Instagram, Pinduoduo, LinkedIn) or cloud IP unblocking without proxies? **EveryInfra** covers **127 platforms / 1,080 capabilities** from **`$0.56 / 1K`** (`$0/mo` subscription, failed calls `$0`). **[Get Free API Key (`/app`) →](https://everyinfra.com/app?ref=d2-mag-fetch-b1)** · [API Docs](https://everyinfra.com/en/docs?ref=d2-mag-fetch-b1)
+> Need structured JSON from **login-walled platforms** (Xiaohongshu, TikTok, Douyin, X, Instagram, Pinduoduo, LinkedIn) or cloud IP unblocking without proxies? **EveryInfra** covers **127 platforms / 1,080 capabilities** from **`$0.56 / 1K`** (`$0/mo` subscription, per-key caps & transparent pay-as-you-go). **[Get Free API Key (`/app`) →](https://everyinfra.com/app?ref=d2-mag-fetch-b1)** · [API Docs](https://everyinfra.com/en/docs?ref=d2-mag-fetch-b1)
 
 **One command to turn any URL into clean, token-saving Markdown or JSON for AI agents** — **100% free, zero API keys, zero runtime dependencies, zero browser cookies**.
 
