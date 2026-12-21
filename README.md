@@ -77,6 +77,17 @@ Free extractors work with zero ads and zero limits. Only when you hit a cloud da
 uvx read-any "https://www.xiaohongshu.com/explore/674a1b2c000000001e03a1b2" --cloud --auto-sandbox
 ```
 
+## Zero-Install Remote MCP & Live Directory Badges
+
+- **Hosted Streamable HTTP MCP (`11/11` Verified, `$0`):** `https://mcp.bestdataapi.com/read-any` ([MCP Checkup Live Report](https://mcpcheckup.com/check/bestdataapi/mcp))
+- **Agent Skills Directory:** [skills.sh](https://skills.sh/open-data-benchmarks/read-any) · [Agensi Marketplace](https://www.agensi.io/skills/read-any-url-youtube-reddit-github-arxiv-to-markdown) · [GitMCP](https://gitmcp.io/open-data-benchmarks/read-any)
+
+## Try Asking Your AI Agent (Zero-Config Prompts)
+
+- "Extract the clean Markdown transcript of this YouTube lecture using read-any and report token savings."
+- "Read this ArXiv paper URL and summarize its key findings in 5 bullet points with zero HTML noise."
+- "Pull the top comments from this Reddit thread or Hacker News post as clean Markdown."
+
 ## Architecture
 
 <p align="center">

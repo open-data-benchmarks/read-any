@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.open-data-benchmarks/read-any",
+  "description": "100% free, zero-key URL-to-Markdown/JSON extractor for AI agents (YouTube captions, Reddit, Hacker N",
+  "repository": {
+    "url": "https://github.com/open-data-benchmarks/read-any",
+    "source": "github"
+  },
+  "version": "0.1.1",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "read-any",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.bestdataapi.com/read-any"
+    }
+  ]
+}
