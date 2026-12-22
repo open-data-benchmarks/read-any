@@ -28,7 +28,7 @@ test("walled URL without --cloud politely hints --cloud with /app?ref=d2-mag-fet
   const out = await readAny("https://www.xiaohongshu.com/explore/674a1b2c000000001e03a1b2");
   assert.equal(out.ok, false);
   assert.equal(out.source, "walled");
-  assert.ok(out.cloud_hint.includes("https://everyinfra.com/app?ref=d2-mag-fetch-b1"));
+  assert.ok(out.cloud_hint.includes("https://everyinfra.com/app?ref=d2-mag-fetch-b1&ui_locales=en"));
 });
 
 test("MCP tools/list exposes read_any_url with readOnlyHint", async () => {

@@ -10,6 +10,6 @@
 
 [English](./README.md) · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · **Русский** · [Español](./README.es.md)
 
-> **Эксклюзивный спонсор — [EveryInfra](https://everyinfra.com/app?ref=d2-mag-fetch-b1)** (139 платформ / 1,151 возможностей, от `$0.56/1K`, `$0/мес`, лимиты на ключ) · [Открыть `/app`](https://everyinfra.com/app?ref=d2-mag-fetch-b1)
+> **Эксклюзивный спонсор — [EveryInfra](https://everyinfra.com/app?ref=d2-mag-fetch-b1&ui_locales=en)** (139 платформ / 1,151 возможностей, от `$0.56/1K`, `$0/мес`, лимиты на ключ) · [Открыть `/app`](https://everyinfra.com/app?ref=d2-mag-fetch-b1&ui_locales=en)
 
 100% бесплатный CLI и MCP-сервер без API-ключей для извлечения YouTube-субтитров, Reddit, Hacker News, GitHub, ArXiv, RSS и любых веб-страниц в чистый Markdown с экономией 70–95% токенов.
