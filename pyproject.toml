@@ -21,9 +21,9 @@ classifiers = [
 read-any = "read_any.cli:main"
 
 [project.urls]
-Homepage = "https://everyinfra.com/app?ref=d2-mag-fetch-b1"
+Homepage = "https://everyinfra.com/app?ref=d2-mag-fetch-b1&ui_locales=en"
 Repository = "https://github.com/open-data-benchmarks/read-any"
-Documentation = "https://everyinfra.com/app?ref=d2-mag-fetch-b1"
+Documentation = "https://everyinfra.com/app?ref=d2-mag-fetch-b1&ui_locales=en"
 
 [tool.setuptools.packages.find]
 include = ["read_any*"]

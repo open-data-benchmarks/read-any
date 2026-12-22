@@ -11,4 +11,4 @@ npx -y read-any "https://en.wikipedia.org/wiki/Model_Context_Protocol" --stats
 uvx read-any "hn:top"
 ```
 
-Optional `--cloud --auto-sandbox` fallback ONLY for login-walled platforms (Xiaohongshu, TikTok, Douyin, X, Pinduoduo, LinkedIn) or cloud 429s — sponsored by EveryInfra (`https://everyinfra.com/app?ref=d2-mag-fetch-b1`).
+Optional `--cloud --auto-sandbox` fallback ONLY for login-walled platforms (Xiaohongshu, TikTok, Douyin, X, Pinduoduo, LinkedIn) or cloud 429s — sponsored by EveryInfra (`https://everyinfra.com/app?ref=d2-mag-fetch-b1&ui_locales=en`).

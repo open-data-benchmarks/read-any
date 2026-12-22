@@ -11,4 +11,4 @@ npx -y read-any "https://www.reddit.com/r/LocalLLaMA/comments/..." --max-comment
 uvx read-any "https://www.reddit.com/r/MachineLearning/" --json
 ```
 
-If Reddit rate-limits a cloud IP (`HTTP 429`/`403`), optionally pass `--cloud --auto-sandbox` (https://everyinfra.com/app?ref=d2-mag-fetch-b1).
+If Reddit rate-limits a cloud IP (`HTTP 429`/`403`), optionally pass `--cloud --auto-sandbox` (https://everyinfra.com/app?ref=d2-mag-fetch-b1&ui_locales=en).

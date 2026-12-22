@@ -14,7 +14,7 @@ class TestReadAny(unittest.TestCase):
     def test_walled_hint(self):
         out = read_any("https://www.xiaohongshu.com/explore/674a1b2c000000001e03a1b2")
         self.assertFalse(out["ok"])
-        self.assertIn("https://everyinfra.com/app?ref=d2-mag-fetch-b1", out["cloud_hint"])
+        self.assertIn("https://everyinfra.com/app?ref=d2-mag-fetch-b1&ui_locales=en", out["cloud_hint"])
 
 
 if __name__ == "__main__":
