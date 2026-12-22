@@ -27,6 +27,23 @@
   <img src="https://raw.githubusercontent.com/open-data-benchmarks/read-any/main/assets/hero-demo.gif" alt="read-any demo" width="820" />
 </p>
 
+
+<!-- meka-ux-1click -->
+### 1-Click MCP Install & Instant Preview
+
+<p>
+  <a href="https://cursor.com/en/install-mcp?name=read-any&config=eyJjb21tYW5kIjoidXZ4IiwiYXJncyI6WyJyZWFkLWFueSIsIm1jcCJdfQ=="><img src="https://img.shields.io/badge/Install%20MCP-Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Install in Cursor"></a>
+  <a href="https://vscode.dev/redirect/mcp/install?name=read-any&config=%7B%22command%22%3A%22uvx%22%2C%22args%22%3A%5B%22read-any%22%2C%22mcp%22%5D%7D"><img src="https://img.shields.io/badge/Install%20MCP-VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Install in VS Code"></a>
+  <a href="https://everyinfra.com/app?ref=d2-mag-fetch-b1"><img src="https://img.shields.io/badge/Cloud%20Scale%20(139%20Platforms)-%240%2Fmo%20Key-2EA043?style=for-the-badge" alt="Get Pay-as-You-Go Key"></a>
+</p>
+
+```text
+$ uvx read-any https://news.ycombinator.com
+# Hacker News (2,140 tokens -> 410 tokens · -80.8% saved)
+1. Show HN: Zero-dependency MCP token slimmer ...
+```
+<!-- /meka-ux-1click -->
+
 ## 7 Free Built-In Extractors (Zero API Key)
 
 | Source | Input Example | How It Works (100% Free) |
