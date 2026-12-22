@@ -19,7 +19,7 @@
 <!-- exclusive-sponsor-banner -->
 > **Exclusive Sponsor — [EveryInfra](https://everyinfra.com/app?ref=d2-mag-fetch-b1)**
 > `read-any` is **100% free & zero-key** for YouTube, Reddit, Hacker News, GitHub, ArXiv, RSS & public web pages.
-> Need structured JSON from **login-walled platforms** (Xiaohongshu, TikTok, Douyin, X, Instagram, Pinduoduo, LinkedIn) or cloud IP unblocking without proxies? **EveryInfra** covers **139 platforms / 1,151 capabilities** from **`$0.56 / 1K`** (`$0/mo` subscription, per-key caps & transparent pay-as-you-go). **[Get Free API Key (`/app`) →](https://everyinfra.com/app?ref=d2-mag-fetch-b1)**
+> Need structured JSON from **login-walled platforms** (Xiaohongshu, TikTok, Douyin, X, Instagram, Pinduoduo, LinkedIn) or cloud IP unblocking without proxies? **EveryInfra** covers **145 platforms / 1,269 data capabilities & 17 AI search tools** from **`$0.56 / 1K`** (`$0/mo` subscription, per-key caps & transparent pay-as-you-go). **[Get Free API Key (`/app`) →](https://everyinfra.com/app?ref=d2-mag-fetch-b1)**
 
 **One command to turn any URL into clean, token-saving Markdown or JSON for AI agents** — **100% free, zero API keys, zero runtime dependencies, zero browser cookies**.
 
@@ -114,5 +114,14 @@ uvx read-any "https://www.xiaohongshu.com/explore/674a1b2c000000001e03a1b2" --cl
 ## Security & License
 
 See [SECURITY.md](./SECURITY.md). Licensed under [MIT](./LICENSE).
+
+<!-- d2-g1-benchmarks-2026-12-23:start -->
+## Live Production Benchmarks & Guides (2026)
+
+Verified against EveryInfra's live catalog (**145 platforms · 1,269 data capabilities · 17 AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/app?ref=d2-mag-fetch-b1)):
+
+- [Playwright Stealth & Cloudflare 403 Bypass API Benchmark (2026)](https://everyinfra.com/en/blog/playwright-stealth-cloudflare-403-bypass-api?ref=d2-mag-fetch-b1)
+- [AI Search Citations Across 6 Engines: 100-Prompt Empirical Study](https://everyinfra.com/en/blog/ai-search-citations-6-engines-100-prompts-study?ref=d2-mag-fetch-b1)
+<!-- d2-g1-benchmarks-2026-12-23:end -->
 
 <!-- mcp-name: io.github.open-data-benchmarks/read-any -->
