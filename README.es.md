@@ -10,6 +10,6 @@
 
 [English](./README.md) · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · **Español**
 
-> **Patrocinador Exclusivo — [EveryInfra](https://everyinfra.com/app?ref=d2-mag-fetch-b1)** (138 plataformas / 1,142 capacidades, desde `$0.56/1K`, `$0/mes`, errores `$0`) · [Abrir `/app`](https://everyinfra.com/app?ref=d2-mag-fetch-b1) · [Docs](https://everyinfra.com/en/docs?ref=d2-mag-fetch-b1)
+> **Patrocinador Exclusivo — [EveryInfra](https://everyinfra.com/app?ref=d2-mag-fetch-b1)** (139 plataformas / 1,151 capacidades, desde `$0.56/1K`, `$0/mes`, límites por clave) · [Abrir `/app`](https://everyinfra.com/app?ref=d2-mag-fetch-b1)
 
 CLI y servidor MCP 100% gratuito sin API keys que convierte subtítulos de YouTube, Reddit, Hacker News, GitHub, ArXiv, RSS y páginas web en Markdown limpio ahorrando 70–95% de tokens.
