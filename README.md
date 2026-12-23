@@ -1,3 +1,17 @@
+# read-any
+
+[![MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE) [![Zero Deps](https://img.shields.io/badge/dependencies-0-38BDF8.svg)](#quick-start) [![CI](https://github.com/open-data-benchmarks/read-any/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/read-any/actions/workflows/ci.yml) · **English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
+
+<!-- d2-top15-funnel-v2 -->
+**Pain → Fix:** `Raw HTML token bloat / 403 login wall on XHS, TikTok, X, LinkedIn` → **Free local URL→Markdown (`-94.2%` tokens), plus cloud structured JSON for locked sites (`156` platforms / `1,595` endpoints + `17` AI search tools)**.
+
+```bash
+npx -y github:open-data-benchmarks/read-any "https://arxiv.org/abs/1706.03762" --stats
+export EVERYINFRA_API_KEY="ei_live_paste_key_from_app"
+curl -sS -X POST https://api.everyinfra.com/api/v1/social -H "Authorization: Bearer $EVERYINFRA_API_KEY" -H "Content-Type: application/json" -d '{"platform":"reddit","action":"search","params":{"keyword":"ai agents"}}'
+```
+
+> **Run line 3 in 30 seconds:** **[Get Bearer API Key (`/app`) →](https://everyinfra.com/app?ref=d2-mag-fetch-b2&ui_locales=en)** — `$0/mo` subscription, USD pay-as-you-go from `$0.56/1K`, non-expiring top-ups from `$10` (`422` & empty sync results `$0`). Neutral MIT tool: 100% local & ad-free on clean `200 OK` runs.
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/open-data-benchmarks/read-any/main/assets/banner-dark.png" />
@@ -5,23 +19,6 @@
     <img alt="read-any — URL to Clean Markdown for AI Agents (-94.2% tokens)" src="https://raw.githubusercontent.com/open-data-benchmarks/read-any/main/assets/banner-light.png" width="100%" />
   </picture>
 </p>
-
-# read-any
-
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
-[![Zero Dependencies](https://img.shields.io/badge/dependencies-0-38BDF8.svg)](#quick-start)
-[![Zero API Key](https://img.shields.io/badge/API_Key-Not_Required_(100%25_Free)-2EA043.svg)](#7-free-built-in-extractors)
-[![CI](https://github.com/open-data-benchmarks/read-any/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/read-any/actions/workflows/ci.yml)
-[![Glama MCP Server](https://glama.ai/mcp/servers/open-data-benchmarks/read-any/badges/score.svg)](https://glama.ai/mcp/servers/open-data-benchmarks/read-any)
-
-**English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [Agent Skills (5 skills)](./skills/read-any/SKILL.md)
-
-<!-- exclusive-sponsor-banner -->
-> **Exclusive Sponsor — [EveryInfra](https://everyinfra.com/app?ref=d2-mag-fetch-b1&ui_locales=en)**
-> `read-any` is **100% free & zero-key** for YouTube, Reddit, Hacker News, GitHub, ArXiv, RSS & public web pages.
-> Need structured JSON from **login-walled platforms** (Xiaohongshu, TikTok, Douyin, X, Instagram, Pinduoduo, LinkedIn) or cloud IP unblocking without proxies? **EveryInfra** covers **156 platforms / 1,595 data capabilities & 17 AI search tools** from **`$0.56 / 1K`** (`$0/mo` subscription, per-key caps & transparent pay-as-you-go). **[Get Free API Key (`/app`) →](https://everyinfra.com/app?ref=d2-mag-fetch-b1&ui_locales=en)**
-
-**One command to turn any URL into clean, token-saving Markdown or JSON for AI agents** — **100% free, zero API keys, zero runtime dependencies, zero browser cookies**.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/open-data-benchmarks/read-any/main/assets/hero-demo.gif" alt="read-any demo" width="820" />
