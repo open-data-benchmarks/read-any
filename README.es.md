@@ -8,6 +8,8 @@
 
 # read-any
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-open-data-benchmarks-read-any-13a572fa/badge.svg)](https://www.tensorblock.co/mcp/servers/github-open-data-benchmarks-read-any-13a572fa)
+
 [English](./README.md) · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · **Español**
 
 > **Patrocinador Exclusivo — [EveryInfra](https://everyinfra.com/app?ref=d2-mag-fetch-b1&ui_locales=en)** (139 plataformas / 1,151 capacidades, desde `$0.56/1K`, `$0/mes`, límites por clave) · [Abrir `/app`](https://everyinfra.com/app?ref=d2-mag-fetch-b1&ui_locales=en)

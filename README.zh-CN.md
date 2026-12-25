@@ -8,6 +8,8 @@
 
 # read-any（100% 免费零 Key 的 AI 网页/字幕/社区正文提取器）
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-open-data-benchmarks-read-any-13a572fa/badge.svg)](https://www.tensorblock.co/mcp/servers/github-open-data-benchmarks-read-any-13a572fa)
+
 [English](./README.md) · **中文** · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
 
 <!-- exclusive-sponsor-banner -->
