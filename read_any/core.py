@@ -83,7 +83,7 @@ def read_any(url: str, cloud: bool = False, auto_sandbox: bool = False, max_char
                 "platform": det["name"],
                 "url": url,
                 "message": f"{det['name']} requires login cookies / anti-bot tokens that block free direct fetches.",
-                "cloud_hint": f"Tip: re-run with --cloud --auto-sandbox (30 free calls / 5 US cents, zero cookies) or get a key at https://everyinfra.com/app?ref={REF_CODE}&ui_locales=en",
+                "cloud_hint": f"Tip: re-run with --cloud --auto-sandbox (pay-as-you-go USD (no monthly subscription, from $10 at /en/prepaid), zero cookies) or get a key at https://everyinfra.com/app?ref={REF_CODE}&ui_locales=en",
                 "meta": {"upgrade_hint": hint, "env_var": "EVERYINFRA_API_KEY", "signup_url": "https://everyinfra.com/app?ref=d2-cli-no-tty-a&ui_locales=en"},
             }
         tok = os.environ.get("EVERYINFRA_API_KEY", "")
