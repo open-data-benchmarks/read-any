@@ -11,4 +11,4 @@ npx -y read-any "https://www.youtube.com/watch?v=dQw4w9WgXcQ" --stats
 uvx read-any "https://www.youtube.com/watch?v=dQw4w9WgXcQ" --json
 ```
 
-If running on an AWS/GCP/Vercel datacenter IP that triggers YouTube `429`/`IpBlocked`, pass `--cloud --auto-sandbox` (30 free calls / 5 US cents, zero proxies — https://everyinfra.com/app?ref=d2-mag-fetch-b1&ui_locales=en).
+If running on an AWS/GCP/Vercel datacenter IP that triggers YouTube `429`/`IpBlocked`, pass `--cloud --auto-sandbox` (pay-as-you-go USD (no monthly subscription, from $10 at /en/prepaid), zero proxies — https://everyinfra.com/app?ref=d2-mag-fetch-b1&ui_locales=en).
