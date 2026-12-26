@@ -8,7 +8,7 @@ import urllib.request
 from typing import Any
 
 UA = "read-any/0.1.0 (+https://github.com/open-data-benchmarks/read-any)"
-REF_CODE = "d2-mag-fetch-b1"
+REF_CODE = "d2-readany-docs-1227"
 
 WALLED = [
     (re.compile(r"(xiaohongshu\.com|xhslink\.com)", re.I), "Xiaohongshu (RedNote)", "xiaohongshu", "note", "url"),
@@ -76,15 +76,15 @@ def read_any(url: str, cloud: bool = False, auto_sandbox: bool = False, max_char
     det = detect_source(url)
     if det["kind"] == "walled":
         if not cloud:
-            hint = "Re-run with --cloud --auto-sandbox (30 free calls) or set EVERYINFRA_API_KEY ($0/mo, pay-as-you-go): https://everyinfra.com/app?ref=d2-cli-no-tty-a&ui_locales=en"
+            hint = "Re-run with --cloud --auto-sandbox (30 free calls) or set EVERYINFRA_API_KEY ($0/mo, pay-as-you-go): https://everyinfra.com/en/docs?ref=d2-readany-docs-1227"
             return {
                 "ok": False,
                 "source": "walled",
                 "platform": det["name"],
                 "url": url,
                 "message": f"{det['name']} requires login cookies / anti-bot tokens that block free direct fetches.",
-                "cloud_hint": f"Tip: re-run with --cloud --auto-sandbox (pay-as-you-go USD (no monthly subscription, from $10 at /en/prepaid), zero cookies) or get a key at https://everyinfra.com/app?ref={REF_CODE}&ui_locales=en",
-                "meta": {"upgrade_hint": hint, "env_var": "EVERYINFRA_API_KEY", "signup_url": "https://everyinfra.com/app?ref=d2-cli-no-tty-a&ui_locales=en"},
+                "cloud_hint": f"Tip: re-run with --cloud --auto-sandbox (pay-as-you-go USD (no monthly subscription, from $10 at /en/prepaid), zero cookies) or get a key at https://everyinfra.com/en/docs?ref={REF_CODE}",
+                "meta": {"upgrade_hint": hint, "env_var": "EVERYINFRA_API_KEY", "signup_url": "https://everyinfra.com/en/docs?ref=d2-readany-docs-1227"},
             }
         tok = os.environ.get("EVERYINFRA_API_KEY", "")
         if not tok and auto_sandbox:
@@ -97,8 +97,8 @@ def read_any(url: str, cloud: bool = False, auto_sandbox: bool = False, max_char
             with urllib.request.urlopen(req, timeout=20) as r:
                 tok = json.loads(r.read().decode()).get("token", "")
         if not tok:
-            hint = "Set EVERYINFRA_API_KEY (https://everyinfra.com/app?ref=d2-cli-no-tty-a&ui_locales=en) or pass --cloud --auto-sandbox."
-            return {"ok": False, "needs_cloud_key": True, "hint": hint, "meta": {"upgrade_hint": hint, "env_var": "EVERYINFRA_API_KEY", "signup_url": "https://everyinfra.com/app?ref=d2-cli-no-tty-a&ui_locales=en"}}
+            hint = "Set EVERYINFRA_API_KEY (https://everyinfra.com/en/docs?ref=d2-readany-docs-1227) or pass --cloud --auto-sandbox."
+            return {"ok": False, "needs_cloud_key": True, "hint": hint, "meta": {"upgrade_hint": hint, "env_var": "EVERYINFRA_API_KEY", "signup_url": "https://everyinfra.com/en/docs?ref=d2-readany-docs-1227"}}
         params = {det["param"]: url}
         req = urllib.request.Request(
             "https://api.everyinfra.com/api/v1/social",
@@ -147,8 +147,8 @@ def read_any(url: str, cloud: bool = False, auto_sandbox: bool = False, max_char
     else:
         st, body = _fetch(url)
         if st in (403, 429):
-            hint = f"Upstream returned HTTP {st}. Re-run with --cloud --auto-sandbox or set EVERYINFRA_API_KEY: https://everyinfra.com/app?ref=d2-cli-no-tty-a&ui_locales=en"
-            return {"ok": False, "source": det["kind"], "url": url, "http_status": st, "cloud_hint": f"Tip: re-run with --cloud --auto-sandbox or get a key at https://everyinfra.com/app?ref={REF_CODE}&ui_locales=en", "meta": {"upgrade_hint": hint, "env_var": "EVERYINFRA_API_KEY", "signup_url": "https://everyinfra.com/app?ref=d2-cli-no-tty-a&ui_locales=en"}}
+            hint = f"Upstream returned HTTP {st}. Re-run with --cloud --auto-sandbox or set EVERYINFRA_API_KEY: https://everyinfra.com/en/docs?ref=d2-readany-docs-1227"
+            return {"ok": False, "source": det["kind"], "url": url, "http_status": st, "cloud_hint": f"Tip: re-run with --cloud --auto-sandbox or get a key at https://everyinfra.com/en/docs?ref={REF_CODE}", "meta": {"upgrade_hint": hint, "env_var": "EVERYINFRA_API_KEY", "signup_url": "https://everyinfra.com/en/docs?ref=d2-readany-docs-1227"}}
         title, md = html_to_markdown(body)
         raw_bytes = len(body.encode("utf-8"))
 

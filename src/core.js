@@ -1,5 +1,5 @@
 const UA = "read-any/0.1.0 (+https://github.com/open-data-benchmarks/read-any)";
-export const REF_CODE = "d2-mag-fetch-b1";
+export const REF_CODE = "d2-readany-docs-1227";
 
 const WALLED_PLATFORMS = [
   { re: /(xiaohongshu\.com|xhslink\.com)/i, name: "Xiaohongshu (RedNote)", platform: "xiaohongshu", action: "note", param: "url" },
@@ -278,8 +278,8 @@ async function runCloudFallback(walled, url, { autoSandbox = false } = {}) {
       ok: false,
       needs_cloud_key: true,
       platform: walled.name,
-      hint: `Set EVERYINFRA_API_KEY (https://everyinfra.com/app?ref=${REF_CODE}&ui_locales=en) or pass --cloud --auto-sandbox (pay-as-you-go USD (no monthly subscription, from $10 at /en/prepaid)).`,
-      meta: { upgrade_hint: "Set EVERYINFRA_API_KEY ($0/mo, pay-as-you-go) or pass --cloud --auto-sandbox: https://everyinfra.com/app?ref=d2-cli-no-tty-a&ui_locales=en", env_var: "EVERYINFRA_API_KEY", signup_url: "https://everyinfra.com/app?ref=d2-cli-no-tty-a&ui_locales=en" }
+      hint: `Set EVERYINFRA_API_KEY (https://everyinfra.com/en/docs?ref=${REF_CODE}) or pass --cloud --auto-sandbox (pay-as-you-go USD (no monthly subscription, from $10 at /en/prepaid)).`,
+      meta: { upgrade_hint: "Set EVERYINFRA_API_KEY ($0/mo, pay-as-you-go) or pass --cloud --auto-sandbox: https://everyinfra.com/en/docs?ref=d2-readany-docs-1227", env_var: "EVERYINFRA_API_KEY", signup_url: "https://everyinfra.com/en/docs?ref=d2-readany-docs-1227" }
     };
   }
   const params = walled.param === "keyword" ? { keyword: url } : { [walled.param]: url };
@@ -302,8 +302,8 @@ export async function readAny(url, { cloud = false, autoSandbox = false, maxChar
       platform: det.walled.name,
       url,
       message: `${det.walled.name} requires login cookies / anti-bot tokens that block free direct fetches.`,
-      cloud_hint: `Tip: re-run with --cloud --auto-sandbox (pay-as-you-go USD (no monthly subscription, from $10 at /en/prepaid), zero cookies) or get a pay-as-you-go key at https://everyinfra.com/app?ref=${REF_CODE}&ui_locales=en`,
-      meta: { upgrade_hint: `${det.walled.name} is login/anti-bot gated. Pass --cloud --auto-sandbox or set EVERYINFRA_API_KEY: https://everyinfra.com/app?ref=d2-cli-no-tty-a&ui_locales=en`, env_var: "EVERYINFRA_API_KEY", signup_url: "https://everyinfra.com/app?ref=d2-cli-no-tty-a&ui_locales=en" }
+      cloud_hint: `Tip: re-run with --cloud --auto-sandbox (pay-as-you-go USD (no monthly subscription, from $10 at /en/prepaid), zero cookies) or get a pay-as-you-go key at https://everyinfra.com/en/docs?ref=${REF_CODE}`,
+      meta: { upgrade_hint: `${det.walled.name} is login/anti-bot gated. Pass --cloud --auto-sandbox or set EVERYINFRA_API_KEY: https://everyinfra.com/en/docs?ref=d2-readany-docs-1227`, env_var: "EVERYINFRA_API_KEY", signup_url: "https://everyinfra.com/en/docs?ref=d2-readany-docs-1227" }
     };
   }
 
@@ -332,8 +332,8 @@ export async function readAny(url, { cloud = false, autoSandbox = false, maxChar
       url,
       http_status: res.status,
       message: `Upstream returned HTTP ${res.status} (cloud IP rate limit or anti-bot block).`,
-      cloud_hint: `Tip: re-run with --cloud --auto-sandbox (pay-as-you-go USD (no monthly subscription, from $10 at /en/prepaid), no proxies) or get a key at https://everyinfra.com/app?ref=${REF_CODE}&ui_locales=en`,
-      meta: { upgrade_hint: `Upstream returned HTTP ${res.status}. Pass --cloud --auto-sandbox or set EVERYINFRA_API_KEY: https://everyinfra.com/app?ref=d2-cli-no-tty-a&ui_locales=en`, env_var: "EVERYINFRA_API_KEY", signup_url: "https://everyinfra.com/app?ref=d2-cli-no-tty-a&ui_locales=en" }
+      cloud_hint: `Tip: re-run with --cloud --auto-sandbox (pay-as-you-go USD (no monthly subscription, from $10 at /en/prepaid), no proxies) or get a key at https://everyinfra.com/en/docs?ref=${REF_CODE}`,
+      meta: { upgrade_hint: `Upstream returned HTTP ${res.status}. Pass --cloud --auto-sandbox or set EVERYINFRA_API_KEY: https://everyinfra.com/en/docs?ref=d2-readany-docs-1227`, env_var: "EVERYINFRA_API_KEY", signup_url: "https://everyinfra.com/en/docs?ref=d2-readany-docs-1227" }
     };
   }
 
