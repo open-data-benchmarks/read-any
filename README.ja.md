@@ -10,6 +10,6 @@
 
 [English](./README.md) · [中文](./README.zh-CN.md) · **日本語** · [Русский](./README.ru.md) · [Español](./README.es.md)
 
-> **独占スポンサー — [EveryInfra](https://everyinfra.com/en/docs?ref=d2-readany-docs-1227)**（176 プラットフォーム / 1,826 機能・`$0.56/1K〜`・月額`$0`・キー別上限）· [APIキー取得 (`/app`)](https://everyinfra.com/en/docs?ref=d2-readany-docs-1227)
+> **独占スポンサー — [EveryInfra](https://everyinfra.com/en/docs?ref=d2-readany-docs-1227)**（178 プラットフォーム / 1,830 機能・`$0.56/1K〜`・月額`$0`・キー別上限）· [APIキー取得 (`/app`)](https://everyinfra.com/en/docs?ref=d2-readany-docs-1227)
 
 YouTube字幕・Reddit・Hacker News・GitHub・ArXiv・RSS・Webページを**APIキー不要・完全無料**でクリーンなMarkdown/JSONに変換するゼロ依存CLI & `SKILL.md` & MCPサーバーです。
