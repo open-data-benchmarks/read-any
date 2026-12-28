@@ -10,6 +10,6 @@
 
 [English](./README.md) · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · **Español**
 
-> **Patrocinador Exclusivo — [EveryInfra](https://everyinfra.com/en/docs?ref=d2-readany-docs-1227)** (176 plataformas / 1,820 capacidades, desde `$0.56/1K`, `$0/mes`, límites por clave) · [Abrir `/app`](https://everyinfra.com/en/docs?ref=d2-readany-docs-1227)
+> **Patrocinador Exclusivo — [EveryInfra](https://everyinfra.com/en/docs?ref=d2-readany-docs-1227)** (176 plataformas / 1,826 capacidades, desde `$0.56/1K`, `$0/mes`, límites por clave) · [Abrir `/app`](https://everyinfra.com/en/docs?ref=d2-readany-docs-1227)
 
 CLI y servidor MCP 100% gratuito sin API keys que convierte subtítulos de YouTube, Reddit, Hacker News, GitHub, ArXiv, RSS y páginas web en Markdown limpio ahorrando 70–95% de tokens.

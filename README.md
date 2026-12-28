@@ -3,7 +3,7 @@
 [![MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE) [![Zero Deps](https://img.shields.io/badge/dependencies-0-38BDF8.svg)](#quick-start) [![CI](https://github.com/open-data-benchmarks/read-any/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/read-any/actions/workflows/ci.yml) · **English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
 
 <!-- d2-top15-funnel-v2 -->
-**Pain → Fix:** `Raw HTML token bloat / 403 login wall on XHS, TikTok, X, LinkedIn` → **Free local URL→Markdown (`-94.2%` tokens), plus cloud structured JSON for locked sites (`176` platforms / `1,820` capabilities + `17` AI search tools)**.
+**Pain → Fix:** `Raw HTML token bloat / 403 login wall on XHS, TikTok, X, LinkedIn` → **Free local URL→Markdown (`-94.2%` tokens), plus cloud structured JSON for locked sites (`176` platforms / `1,826` capabilities + `17` AI search tools)**.
 
 ```bash
 npx -y github:open-data-benchmarks/read-any "https://arxiv.org/abs/1706.03762" --stats
@@ -115,7 +115,7 @@ See [SECURITY.md](./SECURITY.md). Licensed under [MIT](./LICENSE).
 <!-- d2-g1-benchmarks-2026-12-23:start -->
 ## Live Production Benchmarks & Guides (2026)
 
-Verified against EveryInfra's live catalog (**176 platforms / 1,820 data capabilities · 17 AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/en/docs?ref=d2-readany-docs-1227)):
+Verified against EveryInfra's live catalog (**176 platforms / 1,826 data capabilities · 17 AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/en/docs?ref=d2-readany-docs-1227)):
 
 - [Playwright Stealth & Cloudflare 403 Bypass API Benchmark (2026)](https://everyinfra.com/en/blog/playwright-stealth-cloudflare-403-bypass-api?ref=d2-mag-fetch-b1)
 - [AI Search Citations Across 6 Engines: 100-Prompt Empirical Study](https://everyinfra.com/en/blog/ai-search-citations-6-engines-100-prompts-study?ref=d2-mag-fetch-b1)
